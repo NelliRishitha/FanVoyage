@@ -1,0 +1,55 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Demo User",
+      "email": "demo@fanvoyage.com"
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "title": "Champions League Final",
+      "location": "London, UK",
+      "date": "2026-05-30",
+      "sport": "Football"
+    },
+    {
+      "id": 2,
+      "title": "IPL Grand Finale",
+      "location": "Mumbai, India",
+      "date": "2026-05-25",
+      "sport": "Cricket"
+    },
+    {
+      "id": 3,
+      "title": "Wimbledon Finals",
+      "location": "London, UK",
+      "date": "2026-07-12",
+      "sport": "Tennis"
+    },
+    {
+      "id": 4,
+      "title": "Super Bowl LXI",
+      "location": "Inglewood, USA",
+      "date": "2027-02-14",
+      "sport": "American Football"
+    },
+    {
+      "id": 5,
+      "title": "NBA Finals Game 1",
+      "location": "Los Angeles, USA",
+      "date": "2026-06-04",
+      "sport": "Basketball"
+    }
+  ],
+  "bookings": [
+    {
+      "id": 1,
+      "event_id": 3,
+      "user_id": 1,
+      "seats": 1,
+      "total_price": 100
+    }
+  ]
+}
